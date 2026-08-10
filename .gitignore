@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+logs/*.log
+output/*.xlsx
+output/*.csv
+output/*.json
+output/chrome-profile/
+
+!.gitkeep
+
